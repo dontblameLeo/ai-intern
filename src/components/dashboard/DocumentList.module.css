@@ -1,0 +1,51 @@
+.wrapper {
+  @apply mb-14;
+}
+
+.listHeader {
+  @apply mb-5 flex items-center justify-between;
+}
+
+.title {
+  @apply text-lg font-semibold;
+}
+
+.subtitle {
+  @apply mt-1 text-sm text-slate-500;
+}
+
+.addButton {
+  @apply flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm font-medium hover:bg-slate-50;
+}
+
+.list {
+  @apply overflow-hidden rounded-xl border border-slate-200 bg-white;
+}
+
+.listItem {
+  @apply flex items-center gap-4 border-b border-slate-100 px-5 py-4 last:border-0 hover:bg-slate-50;
+}
+
+.fileIcon {
+  @apply flex h-10 w-10 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600;
+}
+
+.fileInfo {
+  @apply min-w-0 flex-1;
+}
+
+.fileName {
+  @apply truncate text-sm font-medium;
+}
+
+.fileMeta {
+  @apply mt-1 text-xs text-slate-400;
+}
+
+.fileDate {
+  @apply hidden text-xs text-slate-400 sm:block;
+}
+
+.moreButton {
+  @apply text-slate-400 hover:text-slate-700;
+}
