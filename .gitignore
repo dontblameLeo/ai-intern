@@ -5,6 +5,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 lerna-debug.log*
+pnpm-debug.log*
 
 # Diagnostic reports (https://nodejs.org/api/report.html)
 report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
@@ -35,7 +36,7 @@ bower_components
 .lock-wscript
 
 # Compiled binary addons (https://nodejs.org/api/addons.html)
-build/Release
+build/
 
 # Dependency directories
 node_modules/
@@ -80,7 +81,7 @@ out
 
 # Nuxt.js build / generate output
 .nuxt
-dist
+dist/
 .output
 
 # NitroJS
@@ -155,3 +156,15 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# WebStorm / JetBrains
+.DS_Store
+.idea/
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Local deployment
+.vercel/
