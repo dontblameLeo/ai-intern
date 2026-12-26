@@ -1,3 +1,5 @@
+@reference "../globals.css";
+
 .disclaimer {
   @apply mt-8 text-center text-xs text-slate-400;
 }

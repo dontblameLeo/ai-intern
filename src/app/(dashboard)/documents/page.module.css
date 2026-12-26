@@ -1,3 +1,5 @@
+@reference "../../globals.css";
+
 .header {
   @apply mb-8;
 }

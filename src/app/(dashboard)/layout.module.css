@@ -1,3 +1,5 @@
+@reference "../globals.css";
+
 .wrapper {
   @apply flex min-h-screen bg-[#f8f9fb] text-slate-900;
 }
