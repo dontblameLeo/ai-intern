@@ -1,0 +1,15 @@
+.wrapper {
+  @apply mb-10 text-center;
+}
+
+.iconWrapper {
+  @apply mx-auto mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-100 text-indigo-600;
+}
+
+.title {
+  @apply text-3xl font-semibold tracking-tight;
+}
+
+.subtitle {
+  @apply mt-3 text-sm text-slate-500;
+}
