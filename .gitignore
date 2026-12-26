@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# WebStorm / JetBrains
+.idea/
+*.iml
+
+# Testing
+coverage/
+playwright-report/
+test-results/
+
+# Local deployment
+.vercel/
